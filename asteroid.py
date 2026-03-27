@@ -21,8 +21,6 @@ class Asteroid(CircleShape):
         else:
             self.kill()
             log_event("asteroid_split")
-            rand1 = random.uniform(20, 50)
-            rand2 = random.uniform(20, 50)
             vel1 = self.velocity.rotate(random.randint(-30,30))
             vel2 = self.velocity.rotate(random.randint(-30,30))
             newrad = self.radius - ASTEROID_MIN_RADIUS
